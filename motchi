@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Cooking Blog - Mochi</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff5f8;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .recipe-card {
+            background: white;
+            max-width: 600px;
+            width: 100%;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #ff4d6d;
+            text-align: center;
+            font-size: 28px;
+        }
+        .mochi-image {
+            width: 100%;
+            border-radius: 15px;
+            margin-bottom: 20px;
+        }
+        h3 {
+            color: #c9184a;
+            border-bottom: 2px solid #ffb3c1;
+            padding-bottom: 5px;
+            margin-top: 25px;
+        }
+        ul, ol {
+            color: #444;
+            line-height: 1.8;
+        }
+        .stats {
+            background: #fff0f3;
+            padding: 10px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-around;
+            list-style: none;
+            font-weight: bold;
+        }
+        .tip {
+            background: #fff9db;
+            padding: 15px;
+            border-left: 5px solid #fcc419;
+            border-radius: 5px;
+            margin-top: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="recipe-card">
+    <h1>🍓 Homemade Strawberry Mochi</h1>
+    
+    <img src="1773398536572.png" alt="Delicious Strawberry Mochi" class="mochi-image">
+
+    <p>Mochi is a soft, chewy Japanese treat. This version features a fresh strawberry wrapped in sweet red bean paste!</p>
+
+    <ul class="stats">
+        <li>⏱️ Prep: 20m</li>
+        <li>🔥 Cook: 5m</li>
+        <li>🍱 Servings: 6</li>
+    </ul>
+
+    <h3>🛒 Ingredients</h3>
+    <ul>
+        <li>1 cup Mochiko (Sweet Rice Flour)</li>
+        <li>1/4 cup Sugar</li>
+        <li>1 cup Water</li>
+        <li>6 Fresh Strawberries</li>
+        <li>1/2 cup Sweet Red Bean Paste (Anko)</li>
+        <li>Cornstarch (for dusting)</li>
+    </ul>
+
+    <h3>🍳 Instructions</h3>
+    <ol>
+        <li><strong>Prep:</strong> Wrap each strawberry in a thin layer of red bean paste.</li>
+        <li><strong>Mix:</strong> Whisk rice flour, sugar, and water in a microwave-safe bowl until smooth.</li>
+        <li><strong>Cook:</strong> Microwave for 1 minute, stir, then microwave for another 1 minute until sticky and translucent.</li>
+        <li><strong>Shape:</strong> Dust your counter with cornstarch. Cut dough into 6 pieces, flatten, and wrap around the strawberries.</li>
+    </ol>
+
+    <div class="tip">
+        <strong>💡 Chef's Tip:</strong> Mochi dough is incredibly sticky! Always keep your hands covered in cornstarch while handling it.
+    </div>
+</div>
+
+</body>
+</html>
+What this does:
